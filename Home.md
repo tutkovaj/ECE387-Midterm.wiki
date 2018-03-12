@@ -14,13 +14,3 @@ Once all the setup was done, it was time to connect the servo and webcam accordi
 Next I had to modify the base code to fit my specifications.  The base code had a function that would have the camera scan side to side until it found a face, the issue with this is it made the servo motor move in a clunky fashion.  To try and prevent the clunky aspect of it, I also altered the speed at which the motor increments after each scan.  This makes the servo move in faster increments, which got rid of the stutter issue I had.
 
 I also made it so that when a face is detected, it slows down the increment speed.  I did this because I would run into an issue where the camera would overshoot the face once it was detected, but with a slowed down increment speed, the camera zeros in on the face a lot more efficiently.
-
-
-
-References
-openCV
-[openCV-Link](https://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/)
-Servo
-[Servo-Link](http://www.toptechboy.com/raspberry-pi/raspberry-pi-lesson-28-controlling-a-servo-on-raspberry-pi-with-python/)
-Base Project
-[BaseProject-Link](http://www.instructables.com/id/Face-Tracking-Desk-Fan/)
