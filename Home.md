@@ -3,9 +3,9 @@ Welcome to the ECE387-Midterm wiki!
 ECE 387 Midterm
 Alex Tutkovics
 
-	For my project, I connected my Raspberry Pi 3 Model B to a webcam and a servo motor.  My goal was to have the webcam track the user’s face.  I found a project online that was similar to what I wanted to do.  The main problem I had, was I was not familiar at all with my Raspberry Pi nor was I familiar with Python.
+For my project, I connected my Raspberry Pi 3 Model B to a webcam and a servo motor.  My goal was to have the webcam track the user’s face.  I found a project online that was similar to what I wanted to do. The main problem I had, was I was not familiar at all with my Raspberry Pi nor was I familiar with Python.
   
-	Once I became familiar with both, it was time to download a library called openCV.  OpenCV already had functions that could be called to connect my Raspberry Pi to a webcam.  After the lengthy process of downloading and installing openCV on my Pi, I had to learn how to control servo motors using Python.  I did this through many video tutorials, including the second link listed in references. 
+Once I became familiar with both, it was time to download a library called openCV.  OpenCV already had functions that could be called to connect my Raspberry Pi to a webcam.  After the lengthy process of downloading and installing openCV on my Pi, I had to learn how to control servo motors using Python.  I did this through many video tutorials, including the second link listed in references. 
 
 Once all the setup was done, it was time to connect the servo and webcam accordingly. The servo is connect straight to the Pi using male-to-female wiring.  While the webcam is connect via USB.  
   
