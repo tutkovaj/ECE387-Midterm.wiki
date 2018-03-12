@@ -8,6 +8,8 @@ For my project, I connected my Raspberry Pi 3 Model B to a webcam and a servo mo
 Once I became familiar with both, it was time to download a library called openCV.  OpenCV already had functions that could be called to connect my Raspberry Pi to a webcam.  After the lengthy process of downloading and installing openCV on my Pi, I had to learn how to control servo motors using Python.  I did this through many video tutorials, including the second link listed in references. 
 
 Once all the setup was done, it was time to connect the servo and webcam accordingly. The servo is connect straight to the Pi using male-to-female wiring.  While the webcam is connect via USB.  
+
+![](http://www.toptechboy.com/wp-content/uploads/2015/06/Raspberry-Pi-Servo.jpg)
   
 Next I had to modify the base code to fit my specifications.  The base code had a function that would have the camera scan side to side until it found a face, the issue with this is it made the servo motor move in a clunky fashion.  To try and prevent the clunky aspect of it, I also altered the speed at which the motor increments after each scan.  This makes the servo move in faster increments, which got rid of the stutter issue I had.
 
