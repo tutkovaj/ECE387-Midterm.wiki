@@ -7,7 +7,7 @@ For my project, I connected my Raspberry Pi 3 Model B to a webcam and a servo mo
   
 Once I became familiar with both, it was time to download a library called openCV.  OpenCV already had functions that could be called to connect my Raspberry Pi to a webcam.  After the lengthy process of downloading and installing openCV on my Pi, I had to learn how to control servo motors using Python.  I did this through many video tutorials, including the second link listed in references. 
 
-Once all the setup was done, it was time to connect the servo and webcam accordingly. The servo is connect straight to the Pi using male-to-female wiring.  While the webcam is connect via USB.  
+Once all the setup was done, it was time to connect the servo and webcam accordingly. The servo is connect straight to the Pi using male-to-female wiring.  While the webcam is connect via USB.  The diagram below shows my wiring for the servo motor.
 
 ![](http://www.toptechboy.com/wp-content/uploads/2015/06/Raspberry-Pi-Servo.jpg)
   
